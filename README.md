@@ -1,4 +1,24 @@
+
 # AI-Powered Online Exam Cheating Detection System
+
+# FYP-Exam-Proctoring
+
+## Troubleshooting
+Problem: Eye detection working, but not perfect
+
+Solution:
+
+    - Ensure good lighting on face
+    - Remove glasses if they cause glare
+    - Adjust camera position to be face-level
+
+Problem: Book detection working, but not perfect
+
+Solution:
+    -
+
+## Contributing
+Contributions are welcome! Please open an issue or pull request for any improvements.
 
 <!-- ![System Demo](demo.gif) Add a demo gif later -->
 
@@ -157,3 +177,4 @@ MIT License - See [LICENSE](LICENSE) for details.
 ## ☕ Support the Project
 If you find this project helpful, consider buying me a coffee!
 [Buy Me a Coffee](https://buymeacoffee.com/aarambhdevhub)
+=======
